@@ -1,0 +1,6 @@
+{
+  "name": "تۆپی ژمارە — Dest Xosh",
+  "description": "An arcade ball-tapping number game in Kurdish Sorani with bouncing courtyard physics and real spoken دەست خۆش audio praise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-kurdish: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-display: "Bricolage Grotesque", "Vazirmatn", system-ui, sans-serif;
+  --color-sun-gold: #f5b700;
+  --color-sun-amber: #ff8c1a;
+  --color-zagros-teal: #0e4d64;
+  --color-zagros-deep: #0b2d3c;
+  --color-kilim-red: #cf3636;
+  --color-kilim-green: #188a55;
+  --color-sand-cream: #fff7e6;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-kurdish);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-kurdish {
+  font-family: var(--font-kurdish);
+}
+
+.game-btn-press {
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), opacity 140ms ease, background-color 140ms ease;
+}
+
+.game-btn-press:active {
+  transform: translateY(2px) scale(0.97);
+}
